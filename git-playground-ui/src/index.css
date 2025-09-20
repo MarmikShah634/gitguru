@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@keyframes rotate-border {
+  0% { border-color: #22c55e; }
+  25% { border-color: #16a34a; }
+  50% { border-color: #15803d; }
+  75% { border-color: #16a34a; }
+  100% { border-color: #22c55e; }
+}
+
+.animate-rotate-border {
+  animation: rotate-border 2s linear infinite;
+}
